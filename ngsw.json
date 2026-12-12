@@ -1,0 +1,101 @@
+{
+  "configVersion": 1,
+  "timestamp": 1797069135772,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/favicon.ico",
+        "/index.html",
+        "/main-DJMAWCDG.js",
+        "/manifest.webmanifest",
+        "/polyfills-5CFQRCPP.js",
+        "/styles-J5ZQZQSJ.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/data/Aarathi.json",
+        "/data/Devargal_venduthal.json",
+        "/data/Vazhinadai.json",
+        "/data/ashtottaram.json",
+        "/data/maalai1.json",
+        "/data/maalai2.json",
+        "/data/pancharathinam.json",
+        "/data/saranams108.json",
+        "/data/sastha_ashtakam.json",
+        "/data/sathagam.json",
+        "/icons/icon-128x128.png",
+        "/icons/icon-144x144.png",
+        "/icons/icon-152x152.png",
+        "/icons/icon-192x192.png",
+        "/icons/icon-384x384.png",
+        "/icons/icon-512x512.png",
+        "/icons/icon-72x72.png",
+        "/icons/icon-96x96.png",
+        "/images/Iyappa19.jpg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/data/Aarathi.json": "6f881d04cd1f267f86feec972da7d9c784fefcca",
+    "/data/Devargal_venduthal.json": "cdc83c7bcaeb0f1feb22877ddc61f4103c5867d6",
+    "/data/Vazhinadai.json": "4f43fdce33a4e7ed4ddeaeadf05192cf68f1c79d",
+    "/data/ashtottaram.json": "205122a93df5034f66b1c41bb8abfba264a40819",
+    "/data/maalai1.json": "af8f5a4ab7ee4fcc678597ad3eac9765c1faa8ff",
+    "/data/maalai2.json": "19ff1c9eee7a16749e102af45dd2e5c9c1e06742",
+    "/data/pancharathinam.json": "a293acd8eb0ea9b6527b7500b2b300c719070e05",
+    "/data/saranams108.json": "f058a30a369a67279f245f9cfc027ef036373bfe",
+    "/data/sastha_ashtakam.json": "99482633c4a931db9b0d124693da4d7f456fc1dd",
+    "/data/sathagam.json": "dcac3e6058cf3089963af244e913aff2771e14d7",
+    "/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/images/Iyappa19.jpg": "14c9a40d734634b7c8f8ac01b48bec4f839c0003",
+    "/index.html": "de80113e6cde1b25b55624f42166f8f85f703cf7",
+    "/main-DJMAWCDG.js": "41cb4dbe2da7dedd9697aada7c3e3696946bc7dc",
+    "/manifest.webmanifest": "b7d5c7ed44cd0c765df8a9dfa7993bd94e28a68e",
+    "/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/styles-J5ZQZQSJ.css": "846c08a12eca67ee0ff89ca24b8bf63aa9b2f493"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
